@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nature Paradise | Explore Beautiful Natural Places</title>
+<meta name="description" content="Explore the beauty of nature, serene landscapes, eco-friendly tips, and ways to connect with forests, mountains, and lakes for a peaceful life.">
+<meta name="keywords" content="nature, nature photography, eco-friendly, forests, mountains, lakes, outdoor activities, travel, serenity, wildlife, natural beauty">
+<meta property="og:title" content="Nature Paradise">
+<meta property="og:description" content="Discover beautiful natural places, tips for eco-friendly living, and the calming effect of nature.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80">
+<meta property="og:type" content="website">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  /* Reset & base */
+  * {margin:0; padding:0; box-sizing:border-box;}
+  html {scroll-behavior: smooth;}
+  body {font-family:'Roboto', sans-serif; color:#333; line-height:1.6; background:linear-gradient(to bottom,#a8e6cf,#dcedc1); transition:0.3s;}
+  body.dark-mode {background:#121212; color:#e0e0e0;}
+
+  /* Parallax header */
+  header {background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover; height:70vh; display:flex; align-items:center; justify-content:center; color:white; text-shadow:2px 2px 8px rgba(0,0,0,0.7); position:relative; background-attachment:fixed; transition:0.3s;}
+  body.dark-mode header {filter:brightness(0.7);}
+  header h1 {font-family:'Playfair Display', serif; font-size:3rem; padding:20px; background-color:rgba(0,0,0,0.3); border-radius:10px; text-align:center;}
+
+  nav {display:flex; justify-content:center; background-color:#379683; position:sticky; top:0; z-index:100; transition:0.3s;}
+  body.dark-mode nav {background-color:#1b5e20;}
+  nav a {color:white; text-decoration:none; margin:0 15px; padding:15px 0; display:inline-block; font-weight:bold; transition:0.3s;}
+  nav a:hover {color:#dcedc1; border-bottom:2px solid #dcedc1;}
+
+  .toggle-button {position:fixed; top:15px; right:15px; background-color:#379683; color:white; border:none; padding:10px 15px; border-radius:20px; cursor:pointer; z-index:200; transition:0.3s;}
+  .toggle-button:hover {background-color:#05386b;}
+
+  main {max-width:1100px; margin:40px auto; padding:0 20px; display:flex; gap:20px;}
+  article {flex:3;}
+  article h2 {text-align:center; margin-bottom:20px; color:#379683; font-family:'Playfair Display', serif; font-size:2.2rem;}
+  body.dark-mode article h2 {color:#80cbc4;}
+  article h3 {margin-top:30px; margin-bottom:10px; color:#056d5d;}
+  body.dark-mode article h3 {color:#80cbc4;}
+  article p {margin-bottom:20px; font-size:1.1rem;}
+
+  /* Sticky TOC */
+  .toc {flex:1; position:sticky; top:100px; background:#dcedc1; padding:15px; border-radius:10px; height:max-content;}
+  body.dark-mode .toc {background:#1b5e20;}
+  .toc strong {display:block; margin-bottom:10px;}
+  .toc ul {list-style:disc inside;}
+  .toc a {text-decoration:none; color:#05386b; display:block; margin-bottom:5px; transition:0.3s;}
+  .toc a.active, .toc a:hover {color:#379683;}
+  body.dark-mode .toc a {color:#c8e6c9;}
+  body.dark-mode .toc a.active, body.dark-mode .toc a:hover {color:#80cbc4;}
+
+  /* Article Images */
+  .article-images {display:grid; grid-template-columns:2fr 1fr; gap:20px; margin:30px 0;}
+  .article-images img {width:100%; border-radius:10px; height:auto; object-fit:cover; opacity:0; transform:translateY(30px); transition:0.5s; box-shadow:0 4px 12px rgba(0,0,0,0.3);}
+  .article-images img.visible {opacity:1; transform:translateY(0);}
+
+  /* CTA Button */
+  .cta-button {display:block; width:max-content; margin:20px auto; padding:12px 30px; background-color:#379683; color:white; font-weight:bold; border:none; border-radius:25px; cursor:pointer; transition:0.3s; text-decoration:none; text-align:center;}
+  .cta-button:hover {background-color:#05386b;}
+
+  footer {background-color:#05386b; color:white; text-align:center; padding:20px; margin-top:40px; transition:0.3s;}
+  body.dark-mode footer {background-color:#1b5e20;}
+
+  @media(max-width:1024px){main{flex-direction:column;} .toc{position:relative; top:0; margin-bottom:30px;}}
+  @media(max-width:768px){header h1{font-size:2rem;} nav a{margin:0 10px; font-size:0.9rem;} article p{font-size:1rem;} .article-images{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<button class="toggle-button" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+<header>
+<h1>Welcome to Nature Paradise</h1>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#article">Article</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <aside class="toc">
+    <strong>Contents:</strong>
+    <ul>
+      <li><a href="#importance">Importance of Nature</a></li>
+      <li><a href="#places">Beautiful Places</a></li>
+      <li><a href="#benefits">Health Benefits</a></li>
+      <li><a href="#eco-tips">Eco-Friendly Tips</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ul>
+  </aside>
+
+  <article id="article">
+    <h2>Discover the Beauty of Nature</h2>
+
+    <section id="importance">
+      <h3>Importance of Nature</h3>
+      <p>Nature is essential for life, balancing ecosystems, and sustaining humans and wildlife. Forests, oceans, rivers, and mountains provide beauty, oxygen, food, and resources. Appreciating nature encourages sustainable practices and mindfulness.</p>
+      <p>The sights, sounds, and textures of nature reduce stress and improve mental well-being. Daily exposure, even in small doses, nurtures mindfulness and gratitude for the planet.</p>
+    </section>
+
+    <section id="places">
+      <h3>Beautiful Places to Visit</h3>
+      <div class="article-images">
+        <img data-src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Majestic forest with sunlight filtering through trees">
+        <img data-src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80" alt="Serene lake with reflection of mountains">
+      </div>
+      <p>Explore national parks, lakes, and mountains. From the Rockies to the Amazon, each destination offers a unique experience. Enjoy the serenity, wildlife, and biodiversity while practicing eco-tourism.</p>
+      <p>Nature photography and guided tours can further enhance your connection with these places.</p>
+    </section>
+
+    <section id="benefits">
+      <h3>Health Benefits</h3>
+      <p>Being in nature boosts mental and physical health. Walking in forests improves mood, reduces anxiety, and enhances creativity. Outdoor activities provide exercise while connecting with the environment.</p>
+      <p>Even small habits like gardening or visiting local parks improve focus, reduce stress, and promote relaxation.</p>
+    </section>
+
+    <section id="eco-tips">
+      <h3>Eco-Friendly Living Tips</h3>
+      <p>Reduce your carbon footprint by conserving resources, minimizing plastic, planting trees, and using sustainable products. Gardening, composting, and mindful travel help preserve nature.</p>
+      <p>Sharing tips with others ensures communities collectively protect natural habitats for future generations.</p>
+    </section>
+
+    <section id="conclusion">
+      <h3>Conclusion</h3>
+      <p>Nature provides beauty, resources, and essential balance for life. Explore, protect, and enjoy natural wonders responsibly. Adopting eco-friendly habits preserves the planet for future generations while enriching your life with serenity and inspiration.</p>
+      <p>Stay connected with nature, support sustainability, and celebrate the planet’s diversity. Bookmark your favorite spots, practice mindfulness, and contribute to eco-conscious living.</p>
+    </section>
+
+    <a href="https://ilyasskardutravelsandtours.com/" class="cta-button" target="_blank" rel="noopener"pl>Skardu Tour Packages</a>
+
+  </article>
+</main>
+
+<footer id="contact">
+<p>© 2026 Nature Paradise. All Rights Reserved.</p>
+</footer>
+
+<script>
+  function toggleDarkMode() {document.body.classList.toggle('dark-mode');}
+
+  const sections = document.querySelectorAll('article section');
+  const tocLinks = document.querySelectorAll('.toc a');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 120;
+      if(pageYOffset >= sectionTop) current = section.getAttribute('id');
+    });
+    tocLinks.forEach(a => a.classList.remove('active'));
+    if(current) document.querySelector('.toc a[href="#'+current+'"]').classList.add('active');
+  });
+
+  const images = document.querySelectorAll('.article-images img');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.src = entry.target.dataset.src;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.2});
+  images.forEach(img => observer.observe(img));
+</script>
+
+</body>
+</html>
